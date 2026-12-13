@@ -1,0 +1,10 @@
+[
+ {"id": "l01", "who": "narrator", "text": "Pip found a robot in the park. It only knew one word."},
+ {"id": "l02", "who": "nova", "text": "Hello."},
+ {"id": "l03", "who": "narrator", "text": "It said hello to a tree. To the pond. To one very confused rock."},
+ {"id": "l04", "who": "narrator", "text": "So Pip taught it a second word."},
+ {"id": "l05", "who": "pip", "text": "Goodbye."},
+ {"id": "l06", "who": "narrator", "text": "The robot waved. Pip walked home. And the robot walked right behind."},
+ {"id": "l07", "who": "nova", "text": "Hello."},
+ {"id": "l08", "who": "narrator", "text": "Now it knows three words. Can you guess the third?"}
+]

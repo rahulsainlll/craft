@@ -1,0 +1,7 @@
+{ "name": "Miso", "kind": "animal", "height": 0.8, "headSize": 1.15, "build": "slim",
+  "skin": "#f2a65a", "eye": "#3f8f5a", "ears": "cat", "tail": "cat", "muzzle": true,
+  "top": { "style": "vest", "color": "#4a4f6a", "shirt": "#f7f0e1" },
+  "bottom": { "style": "shorts", "color": "#7a5a3a" },
+  "shoes": { "style": "boots", "color": "#5a3320" },
+  "extras": ["scarf:#e2574c"],
+  "voice": { "id": "am_puck", "speed": 1.0 }, "captionColor": "#ffd76a" }

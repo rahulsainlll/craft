@@ -1,0 +1,14 @@
+node_modules/
+voice-model/
+craft-work/
+__pycache__/
+*.sheet.jpg
+*.play.html
+places.jpg
+assets/kit/episodes/*/voice/
+assets/kit/episodes/*/out/
+assets/kit/episodes/*/film.html
+assets/kit/episodes/*/plan.json
+assets/kit/episodes/*/st_*.jpg
+assets/kit/episodes/*/sheet.jpg
+.DS_Store

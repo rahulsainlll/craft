@@ -1,0 +1,10 @@
+{ "name": "Pip", "kind": "human", "height": 0.74, "headSize": 1.12, "build": "average",
+  "skin": "#f0c39a", "eye": "#3f7a4a",
+  "hair": { "style": "messy", "color": "#7a4a2a" },
+  "face": { "freckles": true, "blush": true },
+  "top": { "style": "hoodie", "color": "#3fa7a0", "accent": "#2f8882" },
+  "bottom": { "style": "shorts", "color": "#4a4f6a" },
+  "shoes": { "style": "sneakers", "color": "#f4a259" },
+  "extras": ["backpack:#e2574c"],
+  "glow": "#ffd76a",
+  "voice": { "id": "af_heart", "speed": 1.0 }, "captionColor": "#9ff5ff" }

@@ -1,0 +1,9 @@
+{ "name": "Orla", "kind": "human", "height": 0.95, "build": "slim",
+  "skin": "#c98f62", "eye": "#7b5cff", "glow": "#b89bff",
+  "hair": { "style": "long", "color": "#f1f1f5" },
+  "face": { "lashes": true, "blush": true },
+  "top": { "style": "robe", "color": "#4b3f8f", "accent": "#edbd4c", "emblem": "star", "emblemColor": "#ffd76a" },
+  "shoes": { "style": "boots", "color": "#3a2f55" },
+  "hat": { "style": "wizard", "color": "#4b3f8f", "accent": "#edbd4c" },
+  "held": { "style": "staff" },
+  "voice": { "id": "af_bella", "speed": 0.92 }, "captionColor": "#dcc8ff" }

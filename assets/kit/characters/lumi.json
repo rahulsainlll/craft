@@ -1,0 +1,9 @@
+{ "name": "Lumi", "kind": "human", "height": 0.7, "headSize": 1.15, "build": "slim",
+  "skin": "#f7d3bf", "eye": "#e2579a", "ears": "elf", "glow": "#ff9fd6",
+  "hair": { "style": "twin", "color": "#ff8fb1" },
+  "face": { "lashes": true, "blush": true },
+  "top": { "style": "dress", "color": "#b8f0d0", "emblem": "heart", "emblemColor": "#ff8fb1" },
+  "shoes": { "style": "sneakers", "color": "#ffffff" },
+  "extras": ["wings:#e8fbff", "halo"],
+  "held": { "style": "wand" },
+  "voice": { "id": "af_sky", "speed": 1.05 }, "captionColor": "#ffc2e4" }

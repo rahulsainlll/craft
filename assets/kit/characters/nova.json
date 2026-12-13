@@ -1,0 +1,6 @@
+{ "name": "Nova", "kind": "robot", "height": 0.9, "build": "round",
+  "skin": "#dfe6ee", "eye": "#35e0ff", "glow": "#35e0ff",
+  "top": { "style": "tee", "color": "#f4a259" },
+  "bottom": { "style": "trousers", "color": "#5a6472" },
+  "shoes": { "style": "boots", "color": "#3d4654" },
+  "voice": { "id": "af_nova", "speed": 1.05 }, "captionColor": "#ffb37a" }

@@ -1,0 +1,10 @@
+{ "name": "Bram", "kind": "human", "height": 1.08, "headSize": 0.92, "build": "strong",
+  "skin": "#e0a878", "eye": "#3a2a22",
+  "hair": { "style": "short", "color": "#c98a3a" },
+  "face": { "beard": true, "brows": "thick", "blush": false },
+  "top": { "style": "armor", "color": "#6a7482", "accent": "#c9d3e0" },
+  "bottom": { "style": "trousers", "color": "#4a3f3a" },
+  "shoes": { "style": "boots", "color": "#5a3320" },
+  "extras": ["cape:#3f6fb0", "belt"],
+  "held": { "style": "sword" },
+  "voice": { "id": "am_onyx", "speed": 0.95 }, "captionColor": "#8fe8d8" }

@@ -1,0 +1,4 @@
+{ "title": "The robot who knew one word",
+  "cast": { "pip": "../../characters/pip.json", "nova": "../../characters/nova.json" },
+  "narrator": { "voice": "am_liam", "speed": 0.95 },
+  "music": "bright" }
